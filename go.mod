@@ -18,7 +18,7 @@ require (
 	go.lumeweb.com/portal-middleware v0.3.7
 	go.lumeweb.com/portal-router v0.7.6
 	go.lumeweb.com/queryutil v0.3.17
-	go.lumeweb.com/web/go/portal-plugin-lbry v0.0.0-20260921145210-452f6c7da66c
+	go.lumeweb.com/web/go/portal-plugin-lbry v0.0.0-20261201150058-1bb5355911d1
 	go.uber.org/zap v1.28.0
 	gorm.io/gorm v1.31.2
 )
